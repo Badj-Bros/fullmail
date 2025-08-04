@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "deploymentName": "dev",
+  "convexUrl": "http://localhost:3000"
+}
